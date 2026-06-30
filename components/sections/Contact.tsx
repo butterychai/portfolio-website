@@ -29,10 +29,10 @@ export default function Contact() {
             <div className="flex flex-col gap-2">
               <span className="text-sm font-mono tracking-widest text-[var(--color-secondary)] uppercase">Email</span>
               <a 
-                href="mailto:ninjashyperat@gmail.com" 
+                href="mailto:workwithbutterychai@gmail.com" 
                 className="text-2xl md:text-4xl font-light tracking-tight text-[var(--color-foreground)] hover:text-[var(--color-accent)] transition-colors duration-500"
               >
-                ninjashyperat@gmail.com
+                workwithbutterychai@gmail.com
               </a>
             </div>
 
