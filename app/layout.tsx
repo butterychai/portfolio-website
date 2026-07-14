@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 // ─── Metadata ────────────────────────────────
@@ -29,6 +30,7 @@ export default function RootLayout({
         <div className="noise-overlay pointer-events-none" />
         
         {children}
+        <SpeedInsights />
       </body>
     </html>
   );
